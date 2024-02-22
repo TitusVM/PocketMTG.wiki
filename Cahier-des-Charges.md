@@ -19,4 +19,3 @@ Le but du compteur de vie n'est pas seulement d'indiquer le nombre de points de 
 ## Objectifs secondaires
 * intégrer des éléments officiels du jeu à travers une API (p.ex [Scryfall](https://scryfall.com))
 * animer le lancer de dés
-* 
